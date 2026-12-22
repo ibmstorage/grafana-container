@@ -82,4 +82,4 @@ LABEL io.openshift.tags="rhceph ceph dashboard grafana"
 LABEL cpe=cpe:/a:redhat:ceph_storage:9.2::el10
 
 # Z-stream indicator
-LABEL Z-VERSION="9.2"
+LABEL Z-VERSION="9.2z1"
